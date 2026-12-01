@@ -6,13 +6,9 @@
 Software para mantenimiento industrial · Cali, Colombia
 
 <p align="center">
-  <a href="https://portfolio-deyverson-astro.vercel.app/">
-    <img alt="Ver portafolio" src="https://img.shields.io/badge/Portafolio-1D4ED8?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" />
-  </a>
+  <a href="https://portfolio-deyverson-astro.vercel.app/"><img alt="Ver portafolio" src="https://img.shields.io/badge/Portafolio-1D4ED8?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" /></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/deyverson/">
-    <img alt="Ver perfil en LinkedIn" src="https://img.shields.io/badge/LinkedIn-24292F?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiI%2BPHBhdGggZmlsbD0iI2ZmZiIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMSAwaDE0bDEgMXYxNGwtMSAxSDFsLTEtMVYxWk0zIDZ2N2gyVjZaTTQgMi41YTEuMjUgMS4yNSAwIDEgMCAwIDIuNSAxLjI1IDEuMjUgMCAwIDAgMC0yLjVaTTcgNnY3aDJWOWExLjI1IDEuMjUgMCAwIDEgMi41IDB2NGgyVjguNUEyLjUgMi41IDAgMCAwIDkgN1Y2WiIvPjwvc3ZnPg%3D%3D" />
-  </a>
+  <a href="https://www.linkedin.com/in/deyverson/"><img alt="Ver perfil en LinkedIn" src="https://img.shields.io/badge/LinkedIn-24292F?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiI%2BPHBhdGggZmlsbD0iI2ZmZiIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMSAwaDE0bDEgMXYxNGwtMSAxSDFsLTEtMVYxWk0zIDZ2N2gyVjZaTTQgMi41YTEuMjUgMS4yNSAwIDEgMCAwIDIuNSAxLjI1IDEuMjUgMCAwIDAgMC0yLjVaTTcgNnY3aDJWOWExLjI1IDEuMjUgMCAwIDEgMi41IDB2NGgyVjguNUEyLjUgMi41IDAgMCAwIDkgN1Y2WiIvPjwvc3ZnPg%3D%3D" /></a>
 </p>
 
 ---
