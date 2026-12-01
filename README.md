@@ -1,25 +1,49 @@
-##  🐺 Hi there, I'm Deyverson 
+<div align="center">
 
-I'm a 23 year old programmer and web developer from Cali, Colombia 🇨🇴.
+# Deyverson Herrera
 
-Technologist in Mechatronics and studying Web development.
+**Tecnólogo Mecatrónico · Desarrollador web**<br>
+Software para mantenimiento industrial · Cali, Colombia
 
-```php
+<p align="center">
+  <a href="https://portfolio-deyverson-astro.vercel.app/">
+    <img alt="Ver portafolio" src="https://img.shields.io/badge/Portafolio-1D4ED8?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/deyverson/">
+    <img alt="Ver perfil en LinkedIn" src="https://img.shields.io/badge/LinkedIn-24292F?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiI%2BPHBhdGggZmlsbD0iI2ZmZiIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMSAwaDE0bDEgMXYxNGwtMSAxSDFsLTEtMVYxWk0zIDZ2N2gyVjZaTTQgMi41YTEuMjUgMS4yNSAwIDEgMCAwIDIuNSAxLjI1IDEuMjUgMCAwIDAgMC0yLjVaTTcgNnY3aDJWOWExLjI1IDEuMjUgMCAwIDEgMi41IDB2NGgyVjguNUEyLjUgMi41IDAgMCAwIDkgN1Y2WiIvPjwvc3ZnPg%3D%3D" />
+  </a>
+</p>
 
-let Deyverson = {
-  code: ['JavaScript', 'TypeScript', 'Astro', 'MySQL', 'HTML', 'CSS', 'Php'],
-  tools: ['ReactJS', 'Svelte', 'TailwindCSS', 'NodeJS'],
-  soon: ['NextJS', 'ExpressJS', 'Python', 'Laravel'],
-  operatingSystems: ['Linux', 'Windows'],
-};
+---
+
+### Proyecto destacado: Maintax CMMS
+
+<a href="https://maintax-cmms-demo.vercel.app/">
+<img src="https://github.com/user-attachments/assets/f75411a9-a047-46a2-866e-b6a06a3a8011" alt="Maintax CMMS: del caos al control" width="720">
+</a>
+
+Órdenes de trabajo, inventario de repuestos, requisiciones y compras en un solo lugar.<br>
+Nació de mi trabajo como planeador de mantenimiento industrial.
+
+<p align="center">
+  <a href="https://maintax-cmms-demo.vercel.app/"><img src="https://img.shields.io/badge/Ver%20demo-1D4ED8?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Ver demo de Maintax" /></a>
+  &nbsp;
+  <a href="https://github.com/Deyverson1/maintax-cmms-demo"><img src="https://img.shields.io/badge/C%C3%B3digo%20fuente-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ver código fuente de Maintax en GitHub" /></a>
+</p>
 
 
-```
+---
 
-<div style="display: flex; justify-content: space-around;">
-    <a href="https://www.linkedin.com/in/deyverson/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-    <a href="https://www.instagram.com/deyverson08/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<a href="https://portfolio-deyverson-astro.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-255E63?style=for-the-badge&logo=About.me&logoColor=white" /></a>
-<!--   <a href=""><img src="" /></a> -->
-  
+### Stack
+
+**Frontend:** React · JavaScript · TypeScript · Astro · Tailwind CSS<br>
+**Datos y backend:** Supabase · Node.js<br>
+**Herramientas:** Git · GitHub · Vercel
+
+---
+
+*Developer and mechatronics technologist building software for industrial maintenance.*
+
 </div>
+
